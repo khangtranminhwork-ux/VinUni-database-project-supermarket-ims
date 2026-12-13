@@ -98,14 +98,11 @@ Many small and mid-size supermarkets in Vietnam still manage stock with Excel sh
 
 ## Team Members and Roles
 
-| Name | Student ID | Role                                                                                |
-|------|-----------|-------------------------------------------------------------------------------------|
-| Tran Minh Khang| V202301067| Desgins ER diagram, schema, data rules, and sample data                             |
-| Tran Binh Minh |V202301065 | Connects the database to the application, handling business rules and data requests |
-| Truong Hoang Bach |V20230999| Desgins UI for system users, plus testing, documentation, and presentation          |
-
-
-
+| Name | Student ID | Role |
+|------|-----------|------|
+| Tran Minh Khang | V202301067 | Designs ER diagram, schema, data rules, and sample data |
+| Tran Binh Minh | V202301065 | Connects the database to the application, handling business rules and data requests |
+| Truong Hoang Bach | V20230999 | Designs UI for system users, plus testing, documentation, and presentation |
 
 
 ## Project Timeline
