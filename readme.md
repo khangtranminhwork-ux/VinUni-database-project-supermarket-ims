@@ -106,7 +106,7 @@ Many small and mid-size supermarkets in Vietnam still manage stock with Excel sh
 
 
 
-@'
+
 
 ## Project Timeline
 
@@ -118,4 +118,3 @@ Many small and mid-size supermarkets in Vietnam still manage stock with Excel sh
 | Table implementation and design document submission | December 25, 2026 |
 | Triggers, procedures, views, test data, backend, and frontend | December 26, 2026 |
 | Final testing, documentation, submission, and presentation | December 27-28, 2026 |
-'@ | Add-Content -Encoding utf8 readme.md
