@@ -6,27 +6,26 @@ Many small and mid-size online fashion and outdoor retailers in Vietnam still tr
 
 ## Functional Requirements
 
-• Create, view, update, and deactivate products and categories, storing details such as SKU, category, segment, size, color, selling price, cost of goods (COGS), and image.
-• Manage supplier information and supplier contracts (validity period, terms), and warn when a contract is about to expire.
-• Create purchase orders to suppliers and record goods received, with stock increasing automatically on receipt.
-• Record customer orders with multiple items per order, with stock decreasing automatically when an order is placed or paid.
-• Track the order lifecycle: created, paid, shipped, delivered, cancelled, returned. Cancelled orders release stock back.
-• Record payments per order (method, amount, installments) and shipments (ship date, delivery date, shipping fee).
-• Support returns with a reason and refund amount, with stock adjusted accordingly.
-• Create and apply promotions (percentage or fixed discount, validity period, applicable category, minimum order value, stackable or not), and store the discount on each order item.
-• Track current stock per product and keep monthly inventory snapshots (received, sold, stock on hand, days of supply, sell-through rate).
-• Alert staff when a product is out of stock, below its reorder level, or overstocked..
+- Create, view, update, and deactivate products and categories, storing details such as SKU, category, segment, size, color, selling price, cost of goods (COGS), and image.
+- Manage supplier information and supplier contracts (validity period, terms), and warn when a contract is about to expire.
+- Create purchase orders to suppliers and record goods received, with stock increasing automatically on receipt.
+- Record customer orders with multiple items per order, with stock decreasing automatically when an order is placed or paid.
+- Track the order lifecycle: created, paid, shipped, delivered, cancelled, returned. Cancelled orders release stock back.
+- Record payments per order (method, amount, installments) and shipments (ship date, delivery date, shipping fee).
+- Support returns with a reason and refund amount, with stock adjusted accordingly.
+- Create and apply promotions (percentage or fixed discount, validity period, applicable category, minimum order value, stackable or not), and store the discount on each order item.
+- Track current stock per product and keep monthly inventory snapshots (received, sold, stock on hand, days of supply, sell-through rate).
 
 ## Non-functional Requirements
 
-• Use primary keys, foreign keys, and constraints so stock quantities and prices can never become invalid (e.g., no negative stock, no negative price).
-• Use transactions so an order and its stock update either both succeed or both fail.
-• Common operations (product search, stock lookup, order creation) should respond within about 1 to 2 seconds, supported by indexes and Redis caching.
-• Passwords are hashed, access is controlled by user roles, and all API input is validated before reaching the database.
-• Use soft deletes for key records and keep an audit trail so history is preserved.
-• A simple, clear web interface that works on common browsers and screen sizes, usable by staff with little technical training.
-• Clean, modular code with a documented REST API.
-• The whole system runs with Docker Compose and can be set up with one command.
+- Use primary keys, foreign keys, and constraints so stock quantities and prices can never become invalid (e.g., no negative stock, no negative price).
+- Use transactions so an order and its stock update either both succeed or both fail.
+- Common operations (product search, stock lookup, order creation) should respond within about 1 to 2 seconds, supported by indexes and Redis caching.
+- Passwords are hashed, access is controlled by user roles, and all API input is validated before reaching the database.
+- Use soft deletes for key records and keep an audit trail so history is preserved.
+- A simple, clear web interface that works on common browsers and screen sizes, usable by staff with little technical training.
+- Clean, modular code with a documented REST API.
+- The whole system runs with Docker Compose and can be set up with one command.
 
 
 ## Planned Core Entities
